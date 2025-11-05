@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\MetalGearSolid.jpg" />
+    <None Remove="Assets\PJ.jpg" />
+    <None Remove="Assets\PokemonZAmain.jpg" />
+    <None Remove="Assets\StarWars.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\MetalGearSolid.jpg" />
+    <Resource Include="Assets\PJ.jpg" />
+    <Resource Include="Assets\PokemonZAmain.jpg" />
+    <Resource Include="Assets\StarWars.jpg" />
+    <Resource Include="F:\Descargas\gtaSanandreas.jpg" Link="Assets\gtaSanandreas.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Views\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
